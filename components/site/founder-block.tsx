@@ -13,13 +13,14 @@ export function FounderBlock() {
               aria-hidden
               className="pointer-events-none absolute inset-0 z-0 opacity-[0.16]"
             >
-              <p className="absolute -left-2 top-6 rotate-[-12deg] font-heading text-[4.5rem] font-semibold leading-none tracking-tight text-foreground sm:text-[5.5rem]">
-                ЯР
+              <p className="absolute -left-2 top-6 rotate-[-12deg] font-heading text-[3.5rem] font-semibold leading-none tracking-tight text-foreground lowercase sm:text-[4.5rem]">
+                art
               </p>
-              <p className="absolute right-2 top-24 rotate-[8deg] font-heading text-5xl font-semibold tracking-tight text-foreground">
-                СТЕНЫ
+              <p className="absolute right-0 top-28 rotate-[8deg] font-heading text-5xl font-semibold tracking-tight text-foreground lowercase sm:text-6xl">
+                wurt
+                <span className="text-primary">.</span>
               </p>
-              <p className="absolute bottom-36 left-4 rotate-[-6deg] font-heading text-4xl font-semibold text-foreground">
+              <p className="absolute bottom-36 left-4 rotate-[-6deg] font-heading text-4xl font-semibold lowercase text-foreground">
                 paint
               </p>
               <span className="absolute right-6 top-10 size-16 rounded-xl border-2 border-dashed border-foreground/35" />
@@ -47,29 +48,29 @@ export function FounderBlock() {
               Алексей Кузнецов
             </h2>
             <p className="font-heading text-lg text-muted-foreground">
-              От уличного граффити — к финишной отделке квартир и офисов
+              От уличных стен до квартир, залов и отелей
             </p>
             <div className="flex flex-col gap-4 text-muted-foreground leading-relaxed">
               <p>
-                Художник и артист с прошлым в уличном граффити. Годы разрисовывал
-                детские бары и интерьеры в Ярославле и области: яркие стены,
-                персонажи, атмосфера места.
+                Алексей начинал с граффити и росписи. В Ярославле и области он
+                красил детские комнаты, бары и рестораны, кинотеатры и боулинги,
+                выставки и галереи. В портфеле есть офисы, жилые проекты и
+                гостиницы, в том числе работы для Park Hotel на Байкале.
               </p>
               <p>
-                Сегодня тот же взгляд на цвет и композицию переносит в жилые и
-                рабочие пространства — уже с профессиональным стилем покраски и
-                декоративной отделки. Вокруг собрана постоянная команда
-                мастеров, которые доводят идею до чистого, ровного результата.
+                Для него квартира или зал это полотно: свет, цвет, ритм плоскостей.
+                Команда artwurt. доводит идею до ровной отделки. Клиент получает
+                стену, которая держит пространство.
               </p>
             </div>
 
             <blockquote className="relative mt-2 rounded-2xl border border-border bg-card px-5 py-5 sm:px-6">
               <p className="font-heading text-lg font-medium tracking-tight text-foreground text-balance sm:text-xl">
-                «Я мыслю современно: никаких подходов „просто покрасить“. Мы
-                делаем с душой и гармоничным подходом.»
+                «Каждая квартира для нас полотно. Цвет и плоскость должны жить в
+                комнате.»
               </p>
               <footer className="mt-3 text-sm text-muted-foreground">
-                — Алексей Кузнецов, основатель artwurt.
+                Алексей Кузнецов, основатель artwurt.
               </footer>
             </blockquote>
           </div>
